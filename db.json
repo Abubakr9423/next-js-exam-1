@@ -1,0 +1,65 @@
+{
+  "regions": [
+    { "name": "Душанбе", "count": 8, "checked": true },
+    { "name": "Худжанд", "count": 14, "checked": false },
+    { "name": "Бохтар", "count": 2, "checked": false },
+    { "name": "Турсунзаде", "count": 1, "checked": false },
+    { "name": "Истаравшан", "count": null, "checked": false },
+    { "name": "Пянджакент", "count": 3, "checked": false },
+    { "name": "Исфара", "count": null, "checked": false },
+    { "name": "Восеъ", "count": null, "checked": false },
+    { "name": "Гарм", "count": null, "checked": false }
+  ],
+  "categories": [
+    { "name": "IT специалист", "count": 8, "checked": true },
+    { "name": "Юрист", "count": 14, "checked": false },
+    { "name": "Продажи, розничная торговля", "count": 1, "checked": false },
+    { "name": "Административный персонал", "count": null, "checked": false },
+    { "name": "Маркетинг, реклама, дизайн", "count": 3, "checked": false },
+    { "name": "Hr, кадры", "count": null, "checked": false },
+    { "name": "Охрана, безопасность", "count": null, "checked": false },
+    { "name": "Бухгалтерия, финансы", "count": null, "checked": false }
+  ],
+  "vacancies": [
+    {
+      "id": 1,
+      "title": "Торговый представитель",
+      "description": "Супервайзер отдела продаж, Душанбе и РРП1. Мы — производитель мыла.",
+      "region": "Душанбе",
+      "category": "Продажи, розничная торговля",
+      "experience": "Опыт от 1 года"
+    },
+    {
+      "id": 2,
+      "title": "Frontend разработчик",
+      "description": "React/Next.js разработка интерфейсов. Компания в Душанбе.",
+      "region": "Душанбе",
+      "category": "IT специалист",
+      "experience": "Опыт от 2 лет"
+    },
+    {
+      "id": 3,
+      "title": "Юрист компании",
+      "description": "Правовое сопровождение сделок. Офис в Худжанде.",
+      "region": "Худжанд",
+      "category": "Юрист",
+      "experience": "Опыт от 3 лет"
+    },
+    {
+      "id": 4,
+      "title": "Маркетолог",
+      "description": "Разработка рекламных кампаний. Офис в Бохтаре.",
+      "region": "Бохтар",
+      "category": "Маркетинг, реклама, дизайн",
+      "experience": "Без опыта"
+    },
+    {
+      "id": 5,
+      "title": "HR менеджер",
+      "description": "Подбор персонала и адаптация сотрудников. Офис в Душанбе.",
+      "region": "Душанбе",
+      "category": "Hr, кадры",
+      "experience": "Опыт от 1 года"
+    }
+  ]
+}

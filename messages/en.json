@@ -1,0 +1,226 @@
+{
+  "home": {
+    "nov1": "Leading trading and distribution company",
+    "novt1": "About the company",
+    "novp1": "“CAPITAL-T” is one of the largest distribution companies in the Republic of Tajikistan, engaged in wholesale trade and distribution of food products, perfumes and cosmetics, hygiene products, and more.",
+    "novp2": "Since 2000, CAPITAL-T LLC has been dynamically developing, establishing new partnerships, increasing the number of clients, improving its material and technical base, and upgrading software systems.",
+    "novp3": "The company regularly carries out extensive work to expand its sales geography in order to cover remote and hard-to-reach regions of the republic. The organizational structure is evolving, wholesale and retail sales are actively developing, and sales and logistics processes are being optimized. Distribution quality is improving, as confirmed by leading market positions.",
+    "novt2": "Values",
+    "novp4": "Commitment to high-quality service, strengthening customer trust, and continuous development. We are proud of our reputation as a leader and reliable partner that contributes to the availability of the best products for businesses and the population of Tajikistan.",
+    "novt3": "Goals",
+    "novp5": "1 Opening a distribution center in GBAO",
+    "novp6": "2 Portfolio expansion",
+    "novp7": "Improve service quality",
+    "novp8": "Today, Capital-T is a modern, dynamically developing company with great potential and prospects.",
+
+    "nav1": "About us",
+    "nav2": "Coverage map",
+    "nav3": "Infrastructure",
+    "nav4": "Partners",
+    "nav5": "News",
+    "nav6": "Vacancies",
+
+    "section1": "About us",
+    "sectionp1": "We are a leading trading and distribution company specializing in the import and sale of a wide range of goods throughout Tajikistan.",
+
+    "valuesTitle": "Values",
+    "valuesText": "Commitment to high-quality service, strengthening customer trust, and continuous development. We are proud of our reputation as a leader and reliable partner that contributes to the availability of the best products for businesses and the population of Tajikistan.",
+
+    "goalsTitle": "Goals",
+    "goal1": "Opening a distribution center in GBAO",
+    "goal2": "Portfolio expansion",
+    "goal3": "Improve service quality",
+
+    "companyText": "Today, Capital-T is a modern, dynamically developing company with great potential and prospects.",
+
+    "experienceYears": "24 years",
+    "experienceText": "serving cities and districts throughout Tajikistan",
+
+    "employeesCount": "300",
+    "employeesText": "dedicated employees",
+
+    "deliveryVolume": "100 t +",
+    "deliveryText": "total daily delivery volume",
+
+    "mainOfficesTitle": "Main offices",
+    "office1Phone": "+992 88 888 0101",
+    "office1Address": "143 M. Nazarshoev Street",
+    "office2Phone": "+992 88 888 0101",
+    "office2Address": "17th microdistrict, building 2",
+
+    "branchesTitle": "Branches with warehouse and sales team",
+    "branch1": "Tursunzade",
+    "branch2": "Istaravshan",
+    "branch3": "Panjakent",
+    "branch4": "Isfara",
+    "branch5": "Bokhtar",
+    "branch6": "Vose",
+    "branch7": "Gharm",
+
+    "coverageTitle": "Coverage map",
+    "region1": "Sogd",
+    "region1Akb": "2170 ACB",
+    "region1Okb": "2110 OCB",
+
+    "region2": "RRS and Khatlon",
+    "region2Akb": "5860 ACB",
+    "region2Okb": "6700 OCB",
+
+    "region3": "GBAO",
+    "region3Akb": "220 ACB",
+    "region3Okb": "360 OCB",
+
+    "infrastructureTitle": "Infrastructure",
+    "warehouseArea": "15,000 sq.m",
+    "warehouseText": "warehouse area",
+    "fleetCount": "70 vehicles",
+    "fleetText": "in our fleet",
+    "clientsCount": "8,000+",
+    "clientsText": "regular clients",
+    "contractsCount": "5+",
+    "contractsText": "exclusive contracts",
+    "citiesCount": "47+",
+    "citiesText": "covered cities",
+
+    "partnersTitle": "Partners and clients",
+    "partnersText": "Our portfolio includes globally recognized brands whose products are successfully promoted in our market. Main product categories: food products and hygiene goods.",
+
+    "newsTitle": "News",
+    "newsButton": "All news",
+    "news1Title": "ILLBURY SMOKED LAGER",
+    "news1Text": "Egestas elit dui scelerisque ut eu purus aliquam vitae habitasse.",
+    "news2Title": "News 2",
+    "news2Text": "Description of the second news item as an example.",
+    "news3Title": "News 3",
+    "news3Text": "Description of the third news item as an example.",
+    "readMore": "Read more",
+
+    "vacanciesTitle": "Vacancies",
+    "vacancyButton": "All vacancies",
+    "vacancy1Exp": "Experience from 1 year",
+    "vacancy1City": "Dushanbe",
+    "vacancy1Title": "Sales Representative",
+    "vacancy1Text": "Sales department supervisor, Dushanbe and RRS. About the company: We are a developing manufacturer of toilet and household soap.",
+
+    "vacancy2Exp": "Experience from 1 year",
+    "vacancy2City": "Khujand",
+    "vacancy2Title": "Merchandiser",
+    "vacancy2Text": "Sales department supervisor, Dushanbe and RRS. About the company: We are a developing manufacturer of toilet and household soap.",
+
+    "vacancy3Exp": "Experience from 1 year",
+    "vacancy3City": "Bokhtar",
+    "vacancy3Title": "Supervisor",
+    "vacancy3Text": "Sales department supervisor, Dushanbe and RRS. About the company: We are a developing manufacturer of toilet and household soap."
+  },
+
+  "banner": {
+    "slide1": {
+      "image": "/image 26.png",
+      "alt": "Capital-T banner",
+      "title": "Capital-T",
+      "subtitle": "A reliable partner for your business growth",
+      "buttons": {
+        "primary": "Become a partner",
+        "secondary": "Contact us"
+      },
+      "stats": {
+        "totalClients": "9500+",
+        "totalClientsText": "Total client base including HoReCa",
+        "activeClients": "8250+",
+        "activeClientsText": "Active client base"
+      }
+    },
+    "slide2": {
+      "image": "/image 27.png",
+      "alt": "Banner 2",
+      "title": "Capital-T",
+      "subtitle": "A reliable partner for your business growth",
+      "buttons": {
+        "primary": "Become a partner",
+        "secondary": "Contact us"
+      },
+      "stats": {
+        "totalClients": "9500+",
+        "totalClientsText": "Total client base including HoReCa",
+        "activeClients": "8250+",
+        "activeClientsText": "Active client base"
+      }
+    },
+    "slide3": {
+      "image": "/unsplash_nbRgZltoOck.png",
+      "alt": "Banner 3",
+      "title": "Capital-T",
+      "subtitle": "A reliable partner for your business growth",
+      "buttons": {
+        "primary": "Become a partner",
+        "secondary": "Contact us"
+      },
+      "stats": {
+        "totalClients": "9500+",
+        "totalClientsText": "Total client base including HoReCa",
+        "activeClients": "8250+",
+        "activeClientsText": "Active client base"
+      }
+    }
+  },
+
+  "companyIntro": {
+    "title": "Leading trading and distribution company",
+    "paragraph1": "“CAPITAL-T” is one of the largest distribution companies in the Republic of Tajikistan, engaged in wholesale trade and distribution of food products, perfumes and cosmetics, hygiene products, and more.",
+    "paragraph2": "Since 2000, CAPITAL-T LLC has been dynamically developing, establishing new partnerships, increasing its client base, improving its material and technical resources, and upgrading software systems.",
+    "paragraph3": "The company regularly carries out extensive work to expand its sales geography in order to cover remote and hard-to-reach regions of the republic. The organizational structure is evolving, wholesale and retail sales are actively developing, and sales and logistics processes are being optimized. Distribution quality is improving, as confirmed by leading market positions.",
+    "readMore": "Read more"
+  },
+
+  "title_main": "Supervisor",
+  "subtitle_position": "Sales Department Supervisor",
+  "subtitle_schedule": "Full-time",
+
+  "company_title": "About the company:",
+  "company_description": "We are a developing manufacturer of toilet and household soap, as well as laundry detergent. Our goal is to provide customers with high-quality products that make their lives more comfortable and cleaner. Join our team and contribute to the company's success!",
+  "company_invite": "We are looking for an energetic and goal-oriented leader! Join our team and reach new heights with us if you possess the following qualities:",
+  "company_req1": "Leadership skills and the ability to motivate a team.",
+  "company_req2": "Strategic thinking and analytical skills.",
+  "company_req3": "Responsibility and organization.",
+  "company_req4": "Ability to make quick decisions and solve problems.",
+  "company_req5": "Result-oriented mindset and customer focus.",
+  "company_req6": "Goal orientation and strong motivation.",
+  "company_req7": "Willingness to work in a highly competitive environment.",
+
+  "candidate_title": "We expect from the candidate:",
+  "candidate_req1": "At least 2 years of experience as a supervisor or sales department manager.",
+  "candidate_req2": "Successful experience in team management and achieving high sales results.",
+  "candidate_req3": "Knowledge of the Dushanbe and RRS market and understanding of work in a highly competitive environment.",
+  "candidate_req4": "Excellent communication and negotiation skills.",
+  "candidate_req5": "Ability to analyze data and develop strategies to increase sales.",
+  "candidate_req6": "Willingness to work intensively and solve complex tasks.",
+
+  "important_title": "Important:",
+  "important_note": "This position requires high determination and readiness to work in a highly competitive environment. We are looking for result-oriented people ready for challenges.",
+
+  "duties_title": "Key responsibilities:",
+  "duty1": "Managing and coordinating the work of a team of sales representatives responsible for a specific territory in Dushanbe and RRS.",
+  "duty2": "Setting goals and tasks for employees and monitoring their performance.",
+  "duty3": "Managing and supporting the team, developing their professional skills.",
+  "duty4": "Developing and implementing effective sales strategies.",
+  "duty5": "Conducting negotiations with key clients and partners.",
+  "duty6": "Analyzing sales and market trends, preparing reports for management.",
+  "duty7": "Ensuring a high level of customer service.",
+  "duty8": "Monitoring sales plan execution and achievement of key performance indicators (KPI).",
+  "duty9": "Managing inventory and coordinating with the logistics department.",
+
+  "offer_title": "We offer:",
+  "offer1": "Salary and bonuses above the national average",
+  "offer2": "Achievable sales plans and established infrastructure",
+  "offer3": "Opportunities for professional growth",
+  "offer4": "Corporate events and training",
+  "offer5": "Motivation and reward programs for top performers",
+  "offer6": "Compensation for transportation and mobile communication",
+  "offer7": "Support and mentoring from experienced colleagues",
+  "offer8": "Modern tools and resources for effective work",
+  "offer_footer": "We are looking for people who are result-oriented and ready for challenges.",
+
+  "cta_title": "Interested in the vacancy?",
+  "cta_description": "Fill in all required information and upload your resume. We will contact you shortly!",
+  "cta_button": "Apply"
+}
